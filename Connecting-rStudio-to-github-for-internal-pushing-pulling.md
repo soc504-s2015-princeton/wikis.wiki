@@ -19,3 +19,8 @@ I hope that makes sense!  Feel free to edit for clarity and correctness.
 
 Best, <br>
 Nick
+<br>
+<br>
+<br>
+Reference - I followed this guide to solve my problem, all credit goes to them! <br>
+http://jeromyanglim.tumblr.com/post/63159223332/how-to-push-existing-git-rstudio-repository-to
